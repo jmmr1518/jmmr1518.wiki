@@ -1,4 +1,4 @@
-<h1 align="center">Hi! I'm Matías Montaño 👋</h1>
+<h1 align="center">Hi! I'm Matías Montaño</h1>
 
 <p align="center">
   <b>Systems Engineering Student · 6th Semester</b>
@@ -6,21 +6,21 @@
 
 <hr>
 
-<h2>🙋‍♂️ About me</h2>
+<h2>About me</h2>
 <p>
   I'm a Systems Engineering student currently in my sixth semester.
   I'm passionate about software development and solving problems with technology.
   This repository is part of my learning process and my growth as a programmer.
 </p>
 
-<h2>🎯 What I'm up to</h2>
+<h2>What I'm up to</h2>
 <ul>
-  <li>📚 Studying the 6th semester of Systems Engineering</li>
-  <li>💻 Practicing programming and software development best practices</li>
-  <li>🌱 Constantly learning new technologies</li>
+  <li>Studying the 6th semester of Systems Engineering</li>
+  <li>Practicing programming and software development best practices</li>
+  <li>Constantly learning new technologies</li>
 </ul>
 
-<h2>🛠️ Technologies and tools</h2>
+<h2>Technologies and tools</h2>
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -29,12 +29,8 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
-<h2>📫 Contact</h2>
+<h2>Contact</h2>
 <ul>
-  <li>GitHub: <a href="https://github.com/YOUR-USERNAME">@YOUR-USERNAME</a></li>
-  <li>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+  <li>GitHub: <a href="https://github.com/jmmr1518">@JMMR1518</a></li>
+  <li>Email: <a href="mailto: jmontanor17@gmail.com">jmontanor17@gmail.com</a></li>
 </ul>
-
-<hr>
-
-<p align="center"><i>Thanks for visiting my repository! ⭐</i></p>
