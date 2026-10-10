@@ -31,6 +31,6 @@
 
 <h2>Contact</h2>
 <ul>
-  <li>GitHub: <a href="https://github.com/jmmr1518">@JMMR1518</a></li>
+  <li>GitHub: <a href="https://github.com/jmmr1518">@jmmr1518</a></li>
   <li>Email: <a href="mailto: jmontanor17@gmail.com">jmontanor17@gmail.com</a></li>
 </ul>
